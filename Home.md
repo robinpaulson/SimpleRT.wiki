@@ -1,6 +1,6 @@
 >What the point of app? Why not use wifi directly?
 
-In some situations you cant use wifi/3g - slow speed, always disconnections, no wifi at all, etc. But if you have BB with fat bandwith, why dont use it, and charge device your device at the same time?
+In some situations you cant use wifi/3g - slow speed, always disconnections, no wifi at all, etc. But if you have BB with fat bandwith, why dont use it and charge your device at the same time?
 
 >How much flowrate do you have?
 
