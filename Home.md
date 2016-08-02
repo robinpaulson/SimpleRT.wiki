@@ -10,6 +10,6 @@ About 100 mbit p/s, which is strange, i thought will be much more, maybe i miss 
 
 Indeed. Just run some of file transfer server (ftp/samba/etc) on android side, and connect to it using 10.10.10.2 ip.
 
->Why Windows is not supports? Are you one of windows haters?
+>Why Windows is not supports? Are you one of the windows haters?
 
 I have small experience in Windows programming. I'd like to support it, but have have not much free time for research. Maybe somebody from open source community will be doing this work.
